@@ -1,0 +1,14 @@
+D:\Projects\library_game_cs\bin\Debug\net10.0\library_game_cs.exe
+D:\Projects\library_game_cs\bin\Debug\net10.0\library_game_cs.deps.json
+D:\Projects\library_game_cs\bin\Debug\net10.0\library_game_cs.runtimeconfig.json
+D:\Projects\library_game_cs\bin\Debug\net10.0\library_game_cs.dll
+D:\Projects\library_game_cs\bin\Debug\net10.0\library_game_cs.pdb
+D:\Projects\library_game_cs\obj\Debug\net10.0\library_game_cs.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\library_game_cs\obj\Debug\net10.0\library_game_cs.AssemblyInfoInputs.cache
+D:\Projects\library_game_cs\obj\Debug\net10.0\library_game_cs.AssemblyInfo.cs
+D:\Projects\library_game_cs\obj\Debug\net10.0\library_game_cs.csproj.CoreCompileInputs.cache
+D:\Projects\library_game_cs\obj\Debug\net10.0\library_game_cs.dll
+D:\Projects\library_game_cs\obj\Debug\net10.0\refint\library_game_cs.dll
+D:\Projects\library_game_cs\obj\Debug\net10.0\library_game_cs.pdb
+D:\Projects\library_game_cs\obj\Debug\net10.0\library_game_cs.genruntimeconfig.cache
+D:\Projects\library_game_cs\obj\Debug\net10.0\ref\library_game_cs.dll
